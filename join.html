@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the email list | IT-Hub Nepal</title>
+<meta name="description" content="Join IT-Hub Nepal: tell us what you want to learn and get open jobs and events by email.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join the email list | IT-Hub Nepal">
+<meta property="og:description" content="Join IT-Hub Nepal: tell us what you want to learn and get open jobs and events by email.">
+<!-- REPLACE: add a 1200x630 image named og-image.png to your repo, then use its full address here -->
+<meta property="og:image" content="https://YOUR-USERNAME.github.io/it-hub-nepal/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f3460">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f3460'/%3E%3Cpath d='M6 52 22 26l9 12 9-16 18 30Z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="opportunities.html">Opportunities</a>
+    <a href="exam-prep.html">Exam prep</a>
+    <a href="community.html">Community</a>
+    <a class="cta" href="join.html" aria-current="page">Email list</a>
+  </div>
+</nav>
+
+<header class="page-head">
+  <div class="wrap">
+    <h1>Join IT-Hub Nepal</h1>
+    <p>Tell us what you want to learn. We’ll use your answers to decide what resources and events to organize next.</p>
+  </div>
+</header>
+
+<main id="main">
+<!-- 5. FORM -->
+<section id="join">
+  <div class="wrap">
+
+    <div class="form-box">
+      <form id="join-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="field">
+          <label for="interest">Interest direction</label>
+          <select id="interest" name="interest" required>
+            <option value="" selected disabled>Choose one</option>
+            <option>Web Development</option>
+            <option>Mobile App</option>
+            <option>Data Science</option>
+            <option>Cybersecurity</option>
+            <option>UI-UX Design</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="goal">What do you most want to get? <span class="opt">(optional)</span></label>
+          <textarea id="goal" name="goal" maxlength="300"></textarea>
+          <span class="count"><span id="count">0</span>/300</span>
+        </div>
+        <div class="field">
+          <label class="ck" for="mentor"><input id="mentor" name="mentor" type="checkbox"> I already work in IT and can answer beginners’ questions</label>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="website">Leave this empty</label>
+          <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <button class="btn btn-navy" type="submit">Join IT-Hub Nepal</button>
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+      </form>
+      <p class="privacy">We only use your email to contact you about IT-Hub Nepal. No spam. Every email has an unsubscribe link.</p>
+    </div>
+    <p class="note">Prefer Facebook? <a href="#" data-facebook>Visit our page</a>.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>IT-Hub Nepal — built for the Nepali IT community.</strong>
+    <ul>
+      <!-- The Facebook address is set once, in config.js (FACEBOOK_URL) -->
+      <li><a href="#" data-facebook>Facebook page</a></li>
+      <!-- REPLACE: your GitHub repository URL -->
+      <li><a href="#">GitHub repo</a></li>
+      <!-- REPLACE: your contact email address -->
+      <li><a href="mailto:hello@example.com">Email</a></li>
+    </ul>
+    <small>This site is static and hosted on GitHub Pages. Form data is stored in Google Sheets.</small>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="form.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found | IT-Hub Nepal</title>
+<style>
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;background:#0f3460;color:#fff;font-family:Georgia,"Times New Roman",serif;line-height:1.6}
+main{max-width:34rem}
+h1{font-size:clamp(2rem,8vw,3.2rem);line-height:1.15;margin:0 0 12px}
+p{margin:0 0 24px;font-family:system-ui,sans-serif;font-size:1.1rem;color:#dbe6f5}
+a{display:inline-block;background:#f4b41a;color:#0f3460;font:600 1rem system-ui,sans-serif;padding:13px 22px;border-radius:6px;text-decoration:none}
+a:hover{background:#e0a010}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <h1>That page isn’t here.</h1>
+  <p>The link may be old or mistyped. The home page has everything: skills, roadmaps, resources, and the email list.</p>
+  <a id="home" href="/">Back to IT-Hub Nepal</a>
+</main>
+<script>
+// REPLACE: your GitHub repository name. Use "" if the site lives at the root of username.github.io.
+const REPO = "it-hub-nepal";
+document.getElementById("home").href = REPO ? "/" + REPO + "/" : "/";
+</script>
+</body>
+</html>
